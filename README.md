@@ -31,7 +31,7 @@ schemas and the relevant SDK version when implementing a connector.
 | Repo | Install | Description |
 |---|---|---|
 | [nativ-python](https://github.com/Nativ-Technologies/nativ-python) | `pip install nativ` | Python SDK, and a command line tool that localizes whole i18n files |
-| [nativ-node](https://github.com/Nativ-Technologies/nativ-node) | `npm install nativ-sdk` | Node.js / TypeScript SDK |
+| [nativ-node](https://github.com/Nativ-Technologies/nativ-node) | `npm install nativ-sdk` | Node.js and TypeScript SDK, with the same command: `npx nativ-sdk localize` |
 | [nativ-mcp](https://github.com/Nativ-Technologies/nativ-mcp) | `uvx nativ-mcp` or `npx -y nativ-mcp` | MCP server for Claude, ChatGPT, Cursor and other AI apps |
 | [langchain-nativ](https://github.com/Nativ-Technologies/langchain-nativ) | `pip install langchain-nativ` | LangChain tools |
 | [llamaindex-nativ](https://github.com/Nativ-Technologies/llamaindex-nativ) | `pip install llamaindex-nativ` | LlamaIndex tools |

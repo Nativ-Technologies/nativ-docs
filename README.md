@@ -22,7 +22,8 @@ schemas and the relevant SDK version when implementing a connector.
 | Directory | Description |
 |---|---|
 | [`custom-gpt/`](custom-gpt/) | OpenAPI spec, system prompt, and step-by-step guide for publishing a Custom GPT that connects to Nativ |
-| [`openai-assistants/`](openai-assistants/) | Function-calling tool definitions (`tools.json`) and setup guide for the OpenAI Assistants API |
+| [`openai-assistants/`](openai-assistants/) | Nativ in the OpenAI Responses API. The Assistants API ended in August 2026 |
+| [`crewai/`](crewai/) | Nativ tools for CrewAI agents |
 | [`integrations-embed/`](integrations-embed/) | Embeddable HTML integrations page used on [usenativ.com](https://usenativ.com) |
 
 ## Related Repos

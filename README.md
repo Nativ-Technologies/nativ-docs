@@ -8,7 +8,7 @@ Setup guides and examples for [Nativ](https://www.usenativ.com), the AI localiza
 - [Build with Nativ](https://www.usenativ.com/integrations/build/): Python/TypeScript quickstarts and custom-plugin architecture.
 - [MCP setup](https://www.usenativ.com/integrations/mcp/): local/hosted setup, tool workflows and media inputs.
 - [Nativ in Claude](https://www.usenativ.com/integrations/claude/) and [Nativ in ChatGPT](https://www.usenativ.com/integrations/chatgpt/): connect the app you already use.
-- [Coding agents](https://www.usenativ.com/integrations/coding-agents/): set up Claude Code, Codex, Cursor, VS Code and Gemini CLI.
+- [Coding agents](https://www.usenativ.com/integrations/coding-agents/): set up Claude Code, Codex, Grok Build (formerly Cursor), VS Code, Antigravity and more.
 - [For AI assistants](https://www.usenativ.com/llms.txt): a short map of Nativ, written for AI to read.
 - [Full MCP capability mapping](https://github.com/Nativ-Technologies/nativ-mcp/blob/main/docs/capabilities.md): exact text, image, audio, subtitle and workspace operations.
 - [Existing public custom GPT](https://chatgpt.com/g/g-69979fd5b5a48191aec8c254b15014e4-nativ-ai-localization): conversational text localisation, distinct from the full MCP server.
@@ -32,7 +32,7 @@ schemas and the relevant SDK version when implementing a connector.
 |---|---|---|
 | [nativ-python](https://github.com/Nativ-Technologies/nativ-python) | `pip install nativ` | Python SDK, and a command line tool that localizes whole i18n files |
 | [nativ-node](https://github.com/Nativ-Technologies/nativ-node) | `npm install nativ-sdk` | Node.js and TypeScript SDK, with the same command: `npx nativ-sdk localize` |
-| [nativ-mcp](https://github.com/Nativ-Technologies/nativ-mcp) | `uvx nativ-mcp` or `npx -y nativ-mcp` | MCP server for Claude, ChatGPT, Cursor and other AI apps |
+| [nativ-mcp](https://github.com/Nativ-Technologies/nativ-mcp) | `uvx nativ-mcp` or `npx -y nativ-mcp` | MCP server for Claude, ChatGPT, Grok Build and other AI apps |
 | [langchain-nativ](https://github.com/Nativ-Technologies/langchain-nativ) | `pip install langchain-nativ` | LangChain tools |
 | [llamaindex-nativ](https://github.com/Nativ-Technologies/llamaindex-nativ) | `pip install llamaindex-nativ` | LlamaIndex tools |
 | [nativ-vercel-ai](https://github.com/Nativ-Technologies/nativ-vercel-ai) | `npm install nativ-vercel-ai` | Vercel AI SDK tools |

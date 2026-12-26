@@ -71,7 +71,10 @@ class TranslateBatchTool(BaseTool):
 
     def _run(self, texts: list, target_language: str) -> str:
         with Nativ(api_key=NATIV_API_KEY) as client:
-            results = client.translate_batch(texts, target_language)
+            # One paid request for every 32 texts.
+            results = client.translate_batch(
+                texts, target_language, shared_context=True
+            )
         return "\n".join(
             f"{i+1}. {r.translated_text}" for i, r in enumerate(results)
         )

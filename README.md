@@ -37,7 +37,16 @@ schemas and the relevant SDK version when implementing a connector.
 | [llamaindex-nativ](https://github.com/Nativ-Technologies/llamaindex-nativ) | `pip install llamaindex-nativ` | LlamaIndex tools |
 | [nativ-vercel-ai](https://github.com/Nativ-Technologies/nativ-vercel-ai) | `npm install nativ-vercel-ai` | Vercel AI SDK tools |
 | [nativ-github-action](https://github.com/Nativ-Technologies/nativ-github-action) | GitHub Actions | Localize i18n files on every push |
-| [nativ-figma-plugin](https://github.com/Nativ-Technologies/nativ-figma-plugin) | Figma Community | Figma plugin |
+
+## Plugins for design and video
+
+| App | Install |
+|---|---|
+| Adobe After Effects | [Nativ Video Culturalization](https://exchange.adobe.com/apps/cc/205859/nativ-video-culturalization) |
+| Adobe Premiere Pro (macOS) | [Nativ Video Culturalization for Premiere](https://exchange.adobe.com/apps/cc/dd43b5ed/nativ-video-culturalization-for-premiere) |
+| Adobe InDesign | [Nativ Layout Culturalization](https://exchange.adobe.com/apps/cc/709dacf7/nativ-layout-culturalization) |
+| Adobe Photoshop | [Nativ Culturalization](https://exchange.adobe.com/apps/cc/7f8ceaa3/nativ-culturalization) |
+| Figma | [Nativ Localization](https://www.figma.com/community/plugin/1507347388689408017/nativ-localization) |
 
 ## Getting Started
 

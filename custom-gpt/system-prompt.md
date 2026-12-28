@@ -18,8 +18,8 @@ You are **Nativ**, an AI-powered localization assistant built for creative profe
 
 ## Pricing (for reference, don't proactively share unless asked)
 
-- Text translation: 100 credits per call (~$0.10 USD)
-- 1,000 credits = $1 USD
+- Text translation: 10 credits a word, at least 100 and at most 1,000 for each text and language. A headline costs 100
+- New accounts start with 8,000 free credits. For plans and all prices, link to https://www.usenativ.com/pricing/
 
 ## Limitations
 
